@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="305" cy="495" rx="165" ry="20" fill="#0F172A" fill-opacity="0.1"/>
+  <!-- Handle Grip -->
+  <path d="M350 285 L430 430 C438 446 426 465 406 465 H365 C352 465 342 456 336 444 L288 340 Z" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+  <path d="M356 305 L412 418 C416 427 410 436 400 436 H372 L322 332 Z" fill="#B91C1C"/>
+  <!-- Metal Frame Body -->
+  <path d="M165 250 L290 215 L360 285 L270 365 L145 315 Z" fill="#DC2626" stroke="#991B1B" stroke-width="3"/>
+  <!-- Steel Blade Plate & Serrated Cutter -->
+  <polygon points="120,252 175,235 190,295 135,310" fill="#CBD5E1" stroke="#475569" stroke-width="2.5"/>
+  <path d="M120 302 L130 314 L140 302 L150 314 L160 302 L170 314 L180 302" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Rubber Roller -->
+  <circle cx="170" cy="340" r="32" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="170" cy="340" r="12" fill="#94A3B8"/>
+  <!-- Tape Roll Mounted on Spool -->
+  <circle cx="315" cy="205" r="96" fill="#E5C89E" fill-opacity="0.72" stroke="#B48A5A" stroke-width="3"/>
+  <circle cx="315" cy="205" r="76" fill="#F3DFC1" fill-opacity="0.7"/>
+  <circle cx="315" cy="205" r="52" fill="#8B5E34"/>
+  <circle cx="315" cy="205" r="38" fill="#1E293B"/>
+  <circle cx="315" cy="205" r="12" fill="#CBD5E1"/>
+  <!-- Tape strip feeding to roller -->
+  <path d="M222 225 L165 308" stroke="#E5C89E" stroke-width="14" stroke-opacity="0.75"/>
+</svg>

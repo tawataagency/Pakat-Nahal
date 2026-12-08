@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="488" rx="190" ry="24" fill="#3B2314" fill-opacity="0.12"/>
+  <defs>
+    <linearGradient id="kraftTop" x1="150" y1="120" x2="450" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4AA7D"/>
+      <stop offset="100%" stop-color="#C19363"/>
+    </linearGradient>
+    <linearGradient id="kraftLeft" x1="110" y1="200" x2="300" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C49566"/>
+      <stop offset="100%" stop-color="#A87A4C"/>
+    </linearGradient>
+    <linearGradient id="kraftRight" x1="300" y1="200" x2="490" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B08152"/>
+      <stop offset="100%" stop-color="#8F6339"/>
+    </linearGradient>
+  </defs>
+  <!-- Isometric Heavy-Duty 5-Layer Carton -->
+  <!-- Top face -->
+  <polygon points="300,120 485,195 300,270 115,195" fill="url(#kraftTop)" stroke="#8F6339" stroke-width="2"/>
+  <!-- Left face -->
+  <polygon points="115,195 300,270 300,468 115,392" fill="url(#kraftLeft)" stroke="#8F6339" stroke-width="2"/>
+  <!-- Right face -->
+  <polygon points="300,270 485,195 485,392 300,468" fill="url(#kraftRight)" stroke="#7A522D" stroke-width="2"/>
+  <!-- Center Flap Seam & Packing Tape -->
+  <polygon points="282,127 318,127 318,263 282,263" fill="#E5C89E" fill-opacity="0.72" transform="skewX(0)"/>
+  <polygon points="200,160 228,149 405,221 377,232" fill="#E5C79B" fill-opacity="0.75"/>
+  <polygon points="377,232 405,221 405,268 377,279" fill="#D4AF7A" fill-opacity="0.82"/>
+  <!-- 5-Layer Corrugated Edge Detail -->
+  <path d="M115 206 L300 281 L485 206" stroke="#7A522D" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="3 3"/>
+  <!-- Shipping Handling Marks on Left Face -->
+  <g transform="translate(148, 286) skewY(22)">
+    <rect x="0" y="0" width="76" height="58" rx="4" fill="#FFFFFF" fill-opacity="0.9"/>
+    <rect x="10" y="12" width="38" height="6" rx="2" fill="#B84B1E"/>
+    <rect x="10" y="24" width="56" height="5" rx="2" fill="#64748B"/>
+    <rect x="10" y="34" width="48" height="5" rx="2" fill="#94A3B8"/>
+    <rect x="10" y="44" width="56" height="5" rx="2" fill="#1E293B"/>
+  </g>
+</svg>

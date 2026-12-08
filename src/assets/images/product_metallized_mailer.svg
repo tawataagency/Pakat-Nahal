@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="495" rx="165" ry="20" fill="#0F172A" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="metalGrad" x1="120" y1="100" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="35%" stop-color="#CBD5E1"/>
+      <stop offset="70%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="metalFlap" x1="150" y1="110" x2="450" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <!-- Back Metallized Envelope -->
+  <g transform="translate(140, 95) rotate(-4)">
+    <rect x="0" y="0" width="265" height="360" rx="16" fill="#94A3B8" stroke="#64748B" stroke-width="2"/>
+  </g>
+  <!-- Front Silver Waterproof Metallized Mailer -->
+  <g transform="translate(175, 120)">
+    <rect x="0" y="0" width="275" height="365" rx="16" fill="url(#metalGrad)" stroke="#64748B" stroke-width="2"/>
+    <!-- Heat-sealed borders -->
+    <rect x="14" y="14" width="247" height="337" rx="10" stroke="#F8FAFC" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="4 4"/>
+    <!-- Self-seal top flap -->
+    <path d="M10 16 C10 10 16 8 22 8 H253 C259 8 265 10 265 16 L265 64 H10 Z" fill="url(#metalFlap)" stroke="#94A3B8" stroke-width="1.5"/>
+    <rect x="28" y="34" width="219" height="12" rx="3" fill="#B84B1E" fill-opacity="0.8"/>
+    <!-- Metallic diagonal highlight -->
+    <path d="M38 92 L238 320" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="32" stroke-linecap="round"/>
+    <!-- Waterproof Label Badge -->
+    <rect x="58" y="155" width="160" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="74" y="174" width="70" height="8" rx="4" fill="#64748B"/>
+    <rect x="74" y="192" width="128" height="8" rx="4" fill="#CBD5E1"/>
+    <rect x="74" y="210" width="102" height="8" rx="4" fill="#CBD5E1"/>
+  </g>
+</svg>

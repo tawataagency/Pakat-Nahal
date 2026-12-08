@@ -1,0 +1,8 @@
+{
+  "name": "پاکت نهال",
+  "description": "پیش‌نمایش فروشگاه اینترنتی پاکت نهال — فروش انواع پاکت پستی، کارتن پستی و ملزومات بسته‌بندی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

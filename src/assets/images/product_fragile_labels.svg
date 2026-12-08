@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="492" rx="170" ry="20" fill="#0F172A" fill-opacity="0.09"/>
+  <!-- Cardboard Core & Roll Back -->
+  <ellipse cx="265" cy="275" rx="122" ry="138" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="2"/>
+  <ellipse cx="265" cy="275" rx="48" ry="56" fill="#A17449"/>
+  <ellipse cx="265" cy="275" rx="34" ry="40" fill="#F5F6F8"/>
+  <!-- Roll Side Cylinder -->
+  <path d="M265 137 H360 C425 137 478 198 478 275 C478 352 425 413 360 413 H265" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Red Fragile Warning Labels on Roll -->
+  <g transform="translate(292, 165)">
+    <rect x="0" y="0" width="140" height="84" rx="8" fill="#DC2626"/>
+    <rect x="10" y="10" width="120" height="64" rx="4" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Wineglass / Fragile Icon -->
+    <path d="M40 24 H60 L57 40 C56 46 44 46 43 40 Z M50 45 V58 M42 58 H58" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="74" y="28" width="44" height="8" rx="3" fill="#FFFFFF"/>
+    <rect x="74" y="44" width="36" height="7" rx="3" fill="#FECACA"/>
+  </g>
+  <g transform="translate(306, 274)">
+    <rect x="0" y="0" width="140" height="84" rx="8" fill="#DC2626"/>
+    <rect x="10" y="10" width="120" height="64" rx="4" stroke="#FFFFFF" stroke-width="2"/>
+    <path d="M40 24 H60 L57 40 C56 46 44 46 43 40 Z M50 45 V58 M42 58 H58" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="74" y="28" width="44" height="8" rx="3" fill="#FFFFFF"/>
+    <rect x="74" y="44" width="36" height="7" rx="3" fill="#FECACA"/>
+  </g>
+</svg>
